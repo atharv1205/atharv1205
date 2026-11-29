@@ -1,11 +1,11 @@
 {
  "username": "atharv1205",
- "generated_at": "2026-11-28T08:27:37Z",
- "total": 3967,
- "active_days": 314,
- "day_count": 371,
- "current_streak": 295,
- "longest_streak": 295,
+ "generated_at": "2026-11-29T07:57:37Z",
+ "total": 3957,
+ "active_days": 313,
+ "day_count": 365,
+ "current_streak": 296,
+ "longest_streak": 296,
  "best_day": {
   "date": "2026-10-07",
   "count": 39
@@ -13,7 +13,7 @@
  "monthly": [
   {
    "month": "2025-11",
-   "total": 21
+   "total": 0
   },
   {
    "month": "2025-12",
@@ -61,7 +61,7 @@
   },
   {
    "month": "2026-11",
-   "total": 385
+   "total": 396
   }
  ],
  "repos": {
@@ -69,41 +69,6 @@
   "forks": 20
  },
  "days": [
-  {
-   "date": "2025-11-23",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-24",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-25",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-26",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-27",
-   "count": 6,
-   "level": 1
-  },
-  {
-   "date": "2025-11-28",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-29",
-   "count": 15,
-   "level": 2
-  },
   {
    "date": "2025-11-30",
    "count": 0,
@@ -1921,6 +1886,11 @@
   },
   {
    "date": "2026-11-28",
+   "count": 11,
+   "level": 2
+  },
+  {
+   "date": "2026-11-29",
    "count": 10,
    "level": 2
   }
